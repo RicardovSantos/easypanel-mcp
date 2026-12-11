@@ -14,6 +14,12 @@ Servidor [MCP](https://modelcontextprotocol.io) para o Claude (ou qualquer clien
 
 > **Atenção:** este servidor pode reiniciar, apagar serviços e **rodar comandos de shell dentro dos seus containers**. Leia o [SECURITY.md](SECURITY.md), principalmente a seção sobre a confirmação ser uma convenção.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Para ver logs, variáveis e status da VPS eu precisava abrir o painel. Os MCPs prontos da comunidade deixavam apagar serviço e reiniciar servidor livremente, com um token que dá acesso à VPS inteira. | Leitura livre e qualquer mudança só com prévia, código e confirmação. Se o painel mudar entre a prévia e o OK, a mudança é recusada em vez de sobrescrever. |
+
 ## Ferramentas
 
 Leitura (executa direto, segredos mascarados):
